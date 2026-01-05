@@ -1,0 +1,11 @@
+class test12
+{
+public static void main(String []args)
+{
+for(int i=0;false;i++)
+{
+System.out.println("HELLO");
+}
+System.out.println("HI");
+}
+}
